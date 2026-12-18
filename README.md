@@ -36,3 +36,4 @@ Technologies Used
 Conclusion
 
 This project helps users calculate simple interest easily and quickly.
+This project is maintained using Git and GitHub version control.
